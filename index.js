@@ -32,5 +32,16 @@ console.log(color.yellow(content[2]));
 console.log(color.red(content[3]));
 
 
+color.setTheme({
+    info: 'green',
+    warn: 'yellow',
+    error: 'red'
+  });
+  
+  console.log('זה מידע'.info);
+  console.log('זו אזהרה'.warn);
+  console.log('זו שגיאה'.error);
+
+
    
 
